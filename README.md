@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @blaze534
-- 👀 I’m interested in Minecraft
-- 💞️ I’m looking to collaborate on Red Velvet Studios
+- 👀 I’m interested in LLM 
+- 💞️ I’m looking to collaborate on Daedalus Systems
 - 📫 How to reach me: on discord: blaze534.py
 - 😄 Pronouns: he/him
 
